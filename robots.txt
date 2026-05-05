@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Disallow admin/private paths if added later
+Disallow: /admin/
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://prompthub.ai/sitemap.xml
+
+# Crawl delay for polite bots
+Crawl-delay: 1
